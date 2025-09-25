@@ -54,7 +54,7 @@ Este esquema representó de manera clara las condiciones de entrada y salida que
 El diagrama fue implementado en **CODESYS** para validar su funcionamiento.  
 Durante esta etapa se asignaron las entradas (B1, B2, B3) y salidas (LEDs para cada estado), comprobando que la lógica cumpliera con la tabla de verdad.  
 
-Video demostrativo:
+Video demostrativo codesys:
 https://github.com/user-attachments/assets/35a479b1-8a37-4d92-b545-a8647627014e
 ---
 
