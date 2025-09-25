@@ -54,6 +54,7 @@ Este esquema representó de manera clara las condiciones de entrada y salida que
 El diagrama fue implementado en **CODESYS** para validar su funcionamiento.  
 Durante esta etapa se asignaron las entradas (B1, B2, B3) y salidas (LEDs para cada estado), comprobando que la lógica cumpliera con la tabla de verdad.  
 
+Video demostrativo:
 https://github.com/user-attachments/assets/35a479b1-8a37-4d92-b545-a8647627014e
 ---
 
@@ -68,3 +69,20 @@ En lugar de sensores reales, se utilizaron **interruptores** que simularon las e
 
 <img width="324" height="266" alt="openplcTANK" src="https://github.com/user-attachments/assets/76acde07-228b-44d6-87db-965a138b15b3" />
 
+# Estándares de Ingeniería
+
+El proyecto se apoyó en el estándar **IEC 61131-3**, que define los lenguajes de programación para controladores lógicos programables (PLC).  
+
+###  IEC 61131-3
+- Es un estándar internacional emitido por la International Electrotechnical Commission (IEC).  
+- Establece los cinco lenguajes de programación principales para sistemas de automatización industrial:  
+  1. Ladder Diagram (LD)  
+  2. Function Block Diagram (FBD)  
+  3. Instruction List (IL)  
+  4. Structured Text (ST)  
+  5. Sequential Function Chart (SFC)  
+- Dentro de este proyecto se utilizó **Ladder Diagram (LD)**, ya que es ampliamente empleado en la industria por su similitud con los diagramas de relés eléctricos tradicionales, lo que facilita la interpretación y la transición hacia sistemas físicos reales.  
+
+###  Relevancia en el proyecto
+- Permite que el diseño sea compatible con diferentes plataformas de simulación y hardware (CODESYS, OpenPLC, Arduino).  
+- Garantiza que la lógica implementada siga un modelo reconocido internacionalmente, lo que facilita la documentación, la estandarización y la futura escalabilidad del sistema hacia sensores reales y entornos industriales.  
