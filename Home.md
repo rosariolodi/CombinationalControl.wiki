@@ -67,7 +67,18 @@ En lugar de sensores reales, se utilizaron **interruptores** que simularon las e
 - Azul → TooFull  
 - Rojo → Error  
 
+Para pasar de OpenPLC al esp32, se usó el siguiente mappeo de pines:
+- %IX0.0 -> D17
+- %IX0.1 -> D18
+- %IX0.2 -> D19
+- %QX0.0 -> D2
+- %QX0.1 -> D4
+- %QX0.2 -> D5
+- %QX0.3 -> D12
+- %QX0.4 -> D13
+
 <img width="324" height="266" alt="openplcTANK" src="https://github.com/user-attachments/assets/76acde07-228b-44d6-87db-965a138b15b3" />
+<img width="734" height="442" alt="pinsOpenPLC" src="https://github.com/user-attachments/assets/4a4f728e-0b7c-4ede-a060-517090914e3f" />
 
 # Estándares de Ingeniería
 
